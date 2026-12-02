@@ -23,6 +23,9 @@
 
 <br/>
 
+[![GitHub Streak](https://demolab.com)](https://git.io/streak-stats)
+
+
 <a href="https://github.com/abdurrab70"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 <a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="https://discord.com/1513803127663366287"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"/></a>
