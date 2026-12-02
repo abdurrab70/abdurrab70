@@ -46,7 +46,7 @@ I'm a MERN-Stack Developer passionate about building modern, responsive, and use
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=abdurrab70&show_icons=true&hide_border=true&bg_color=0D1117&title_color=9333EA&icon_color=00D9FF&text_color=C9D1D9&rank_icon=github" alt="GitHub Statistics" />
+<!-- <img width="48%" src="https://github-readme-stats.vercel.app/api?username=abdurrab70&show_icons=true&hide_border=true&bg_color=0D1117&title_color=9333EA&icon_color=00D9FF&text_color=C9D1D9&rank_icon=github" alt="GitHub Statistics" /> -->
 
 <img width="48%" src="https://github-readme-streak-stats.herokuapp.com?user=abdurrab70&hide_border=true&background=0D1117&stroke=30363D&ring=9333EA&fire=FF1CF7&currStreakNum=00D9FF&sideNums=00D9FF&currStreakLabel=9333EA&sideLabels=C9D1D9&dates=8B949E" alt="GitHub Streak" />
 
