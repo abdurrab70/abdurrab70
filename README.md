@@ -60,13 +60,6 @@ I'm a MERN-Stack Developer focused on building modern web applications using Rea
 A color mixing and palette management application.
 
 </td>
-<td width="50%">
-
-###  Kotha
-
-A real-time messaging application.
-
-</td>
 </tr>
 <tr>
 <td colspan="2" align="center">
