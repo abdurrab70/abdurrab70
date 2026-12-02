@@ -38,6 +38,13 @@
 
 ---
 
+## :chart_with_upwards_trend: Current Stats
+
+<br />
+<p align="center">
+  <img width="60%" src="https://github-readme-streak-stats.herokuapp.com?user=abdurrab70&theme=react&hide_border=true&background=0D1117&stroke=0D1117&fire=FF1CF7&sideLabels=00F0FF&currStreakNum=FF1CF7&ring=FF1CF7&currStreakLabel=FF1CF7&sideNums=00F0FF" />
+</p>
+
 ## <img src="https://img.shields.io/badge/ABOUT_ME-9333EA?style=for-the-badge"/> 
 
 I'm a MERN-Stack Developer focused on building modern web applications using React.js and Node.js. I enjoy solving problems and continuously improving my development skills.
