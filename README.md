@@ -53,7 +53,7 @@ I'm a MERN-Stack Developer focused on building modern web applications using Rea
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" align="center">
 
 ###  Color Fusion Studio
 
