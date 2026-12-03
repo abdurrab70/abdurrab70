@@ -5,7 +5,7 @@
 
 # Md. Abdur Rab
 
-### MERN-Stack Developer
+### MERN Stack Developer. JavaScript Developer.
 
 Building modern web applications with **React.js** & **Node.js**.
 
