@@ -48,7 +48,7 @@ I'm a MERN-Stack Developer passionate about building modern, responsive, and use
 
 <!-- <img width="48%" src="https://github-readme-stats.vercel.app/api?username=abdurrab70&show_icons=true&hide_border=true&bg_color=0D1117&title_color=9333EA&icon_color=00D9FF&text_color=C9D1D9&rank_icon=github" alt="GitHub Statistics" /> -->
 
-<img width="80%" src="https://github-readme-streak-stats.herokuapp.com?user=abdurrab70&hide_border=true&background=0D1117&stroke=30363D&ring=9333EA&fire=FF1CF7&currStreakNum=00D9FF&sideNums=00D9FF&currStreakLabel=9333EA&sideLabels=C9D1D9&dates=8B949E" alt="GitHub Streak" />
+<img width="100%" src="https://github-readme-streak-stats.herokuapp.com?user=abdurrab70&hide_border=true&background=0D1117&stroke=30363D&ring=9333EA&fire=FF1CF7&currStreakNum=00D9FF&sideNums=00D9FF&currStreakLabel=9333EA&sideLabels=C9D1D9&dates=8B949E" alt="GitHub Streak" />
 
 </div>
 
@@ -70,6 +70,19 @@ A color mixing and palette management application.
 
 <a href="YOUR_COLOR_FUSION_REPO_URL">
   <img src="https://img.shields.io/badge/View_Project-9333EA?style=for-the-badge&logo=github&logoColor=white" alt="View Color Fusion Studio" />
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+### ✅ Todo App
+
+A modern task management application.
+
+**React · Node.js · MongoDB**
+
+<a href="YOUR_TODO_REPO_URL">
+  <img src="https://img.shields.io/badge/View_Project-00AFCB?style=for-the-badge&logo=github&logoColor=white" alt="View Todo App" />
 </a>
 
 </td>
