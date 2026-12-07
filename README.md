@@ -86,19 +86,6 @@ A modern task management application.
 </a>
 
 </td>
-<td width="50%" valign="top">
-
-### ✅ Todo App
-
-A modern task management application.
-
-**React · Node.js · MongoDB**
-
-<a href="YOUR_TODO_REPO_URL">
-  <img src="https://img.shields.io/badge/View_Project-00AFCB?style=for-the-badge&logo=github&logoColor=white" alt="View Todo App" />
-</a>
-
-</td>
 </tr>
 </table>
 
