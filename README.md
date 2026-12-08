@@ -21,7 +21,7 @@ Diploma in Computer Science and Engineering (CSE)
 <a href="https://www.linkedin.com/in/md-abdur-rab-90b110185">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
-<a href="YOUR_DISCORD_URL">
+<a href="https://discord.com/channels/1513823066369560666/1513823067166605397">
   <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
 </a>
 <a href="https://mail.google.com/mail/?view=cm&fs=1&to=cse.abdur.rab@gmail.com" target="_blank">
