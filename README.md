@@ -40,7 +40,6 @@ I'm a React & JavaScript Developer passionate about building modern, responsive,
 - 🎓 Diploma in Computer Science and Engineering (CSE).
 - 🌱 Exploring PostgreSQL and Prisma ORM.
 - 📚 Learning TypeScript, Modern JavaScript, and Python with FastAPI.
-- ✨ Always learning, building, and improving.
 
 ---
 
