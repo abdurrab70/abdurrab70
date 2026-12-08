@@ -34,7 +34,7 @@ Diploma in Computer Science and Engineering (CSE)
 
 ## About Me
 
-I'm a MERN-Stack Developer passionate about building modern, responsive, and user-friendly web applications. I enjoy turning ideas into practical solutions and continuously improving my development skills.
+I'm a React & JavaScript Developer passionate about building modern, responsive, and user-friendly web applications. I enjoy turning ideas into practical solutions and continuously improving my development skills.
 
 - 💻 Focused on full-stack web development.
 - 🎓 Diploma in Computer Science and Engineering (CSE).
