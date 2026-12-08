@@ -24,7 +24,7 @@ Diploma in Computer Science and Engineering (CSE)
 <a href="YOUR_DISCORD_URL">
   <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
 </a>
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cse.abdur.rab@gmail.com)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cse.abdur.rab@gmail.com)]
 
 </div>
 
