@@ -5,7 +5,7 @@
 
 # Md. Abdur Rab
 
-### MERN & JavaScript Developer.
+### React & JavaScript Developer.
 
 Building modern web applications with **React.js** & **Node.js**.
 
