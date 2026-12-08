@@ -7,7 +7,7 @@
 
 ### React & JavaScript Developer.
 
-Building modern web applications with **React.js** & **Node.js**.
+Build modern web applications with **React.js** & **Node.js**.
 
 Diploma in Computer Science and Engineering (CSE)
 
