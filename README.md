@@ -15,8 +15,8 @@ Diploma in Computer Science and Engineering (CSE)
 
 <br/>
 
-<a href="https://github.com/abdurrab70">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+<a href="https://abdur-rab-portfolio.netlify.app/" target="_blank">
+  <img src="https://img.shields.io/badge/Portfolio-9333EA?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" />
 </a>
 <a href="https://www.linkedin.com/in/md-abdur-rab-90b110185">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
