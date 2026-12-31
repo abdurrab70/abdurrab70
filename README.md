@@ -61,19 +61,6 @@ I'm a React & JavaScript Developer passionate about building modern, responsive,
 <tr>
 <td width="25%" valign="top">
 
-### 🎨 Color Fusion Studio
-
-Color mixing & palette management app.
-
-**React · Node.js · MongoDB**
-
-<a href="YOUR_COLOR_FUSION_REPO_URL">
-  <img src="https://img.shields.io/badge/View-9333EA?style=for-the-badge&logo=github&logoColor=white" alt="View Color Fusion Studio" />
-</a>
-
-</td>
-<td width="25%" valign="top">
-
 ### ✅ Todo App
 
 Modern task management application.
@@ -81,33 +68,46 @@ Modern task management application.
 **React · Node.js · MongoDB**
 
 <a href="YOUR_TODO_REPO_URL">
-  <img src="https://img.shields.io/badge/View-00AFCB?style=for-the-badge&logo=github&logoColor=white" alt="View Todo App" />
+  <img src="https://img.shields.io/badge/View-9333EA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="View Todo App" />
 </a>
 
 </td>
 <td width="25%" valign="top">
 
-### 🚀 Project 3 Name
+### 💸 MoneyFlow
 
-Short description of your 3rd project.
-
-**React · Tailwind · API**
-
-<a href="YOUR_PROJECT_3_REPO_URL">
-  <img src="https://img.shields.io/badge/View-FF1CF7?style=for-the-badge&logo=github&logoColor=white" alt="View Project 3" />
-</a>
-
-</td>
-<td width="25%" valign="top">
-
-### 💡 Project 4 Name
-
-Short description of your 4th project.
+Real-time expense and cashflow tracking app.
 
 **React · TypeScript · Node.js**
 
-<a href="YOUR_PROJECT_4_REPO_URL">
-  <img src="https://img.shields.io/badge/View-00D9FF?style=for-the-badge&logo=github&logoColor=black" alt="View Project 4" />
+<a href="YOUR_MONEYFLOW_REPO_URL">
+  <img src="https://img.shields.io/badge/View-00AFCB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="View MoneyFlow" />
+</a>
+
+</td>
+<td width="25%" valign="top">
+
+### ⏱️ Personal Time Tracking App
+
+Track focus sessions and daily work hours.
+
+**React · Tailwind · API**
+
+<a href="YOUR_TIME_TRACKER_REPO_URL">
+  <img src="https://img.shields.io/badge/View-FF1CF7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="View Personal Time Tracking App" />
+</a>
+
+</td>
+<td width="25%" valign="top">
+
+### ☁️ Cloudia Weather App
+
+Location-based forecast and weather dashboard.
+
+**React · Tailwind · Open-Meteo**
+
+<a href="YOUR_CLOUDIA_WEATHER_REPO_URL">
+  <img src="https://img.shields.io/badge/View-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=black" alt="View Cloudia Weather App" />
 </a>
 
 </td>
