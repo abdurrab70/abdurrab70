@@ -59,35 +59,60 @@ I'm a React & JavaScript Developer passionate about building modern, responsive,
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="25%" valign="top">
 
 ### 🎨 Color Fusion Studio
 
-A color mixing and palette management application.
+Color mixing & palette management app.
 
 **React · Node.js · MongoDB**
 
 <a href="YOUR_COLOR_FUSION_REPO_URL">
-  <img src="https://img.shields.io/badge/View_Project-9333EA?style=for-the-badge&logo=github&logoColor=white" alt="View Color Fusion Studio" />
+  <img src="https://img.shields.io/badge/View-9333EA?style=for-the-badge&logo=github&logoColor=white" alt="View Color Fusion Studio" />
 </a>
 
 </td>
-<td width="50%" valign="top">
+<td width="25%" valign="top">
 
 ### ✅ Todo App
 
-A modern task management application.
+Modern task management application.
 
 **React · Node.js · MongoDB**
 
 <a href="YOUR_TODO_REPO_URL">
-  <img src="https://img.shields.io/badge/View_Project-00AFCB?style=for-the-badge&logo=github&logoColor=white" alt="View Todo App" />
+  <img src="https://img.shields.io/badge/View-00AFCB?style=for-the-badge&logo=github&logoColor=white" alt="View Todo App" />
+</a>
+
+</td>
+<td width="25%" valign="top">
+
+### 🚀 Project 3 Name
+
+Short description of your 3rd project.
+
+**React · Tailwind · API**
+
+<a href="YOUR_PROJECT_3_REPO_URL">
+  <img src="https://img.shields.io/badge/View-FF1CF7?style=for-the-badge&logo=github&logoColor=white" alt="View Project 3" />
+</a>
+
+</td>
+<td width="25%" valign="top">
+
+### 💡 Project 4 Name
+
+Short description of your 4th project.
+
+**React · TypeScript · Node.js**
+
+<a href="YOUR_PROJECT_4_REPO_URL">
+  <img src="https://img.shields.io/badge/View-00D9FF?style=for-the-badge&logo=github&logoColor=black" alt="View Project 4" />
 </a>
 
 </td>
 </tr>
 </table>
-
 </div>
 
 ---
