@@ -65,9 +65,9 @@ I'm a React & JavaScript Developer passionate about building modern, responsive,
 
 Modern task management application.
 
-**React · Node.js · MongoDB**
+**React · Redux · TypeScript · Node.js · MongoDB**
 
-<a href="YOUR_TODO_REPO_URL">
+<a href="https://mern-todo-app-sepia-zeta.vercel.app/">
   <img src="https://img.shields.io/badge/View-9333EA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="View Todo App" />
 </a>
 
@@ -78,9 +78,9 @@ Modern task management application.
 
 Real-time expense and cashflow tracking app.
 
-**React · TypeScript · Node.js**
+**React · TypeScript · Node.js · MongoDB**
 
-<a href="YOUR_MONEYFLOW_REPO_URL">
+<a href="https://money-flow-expense-tracking.vercel.app/">
   <img src="https://img.shields.io/badge/View-00AFCB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="View MoneyFlow" />
 </a>
 
@@ -91,9 +91,9 @@ Real-time expense and cashflow tracking app.
 
 Track focus sessions and daily work hours.
 
-**React · Tailwind · API**
+**React · TypeScript · Tailwind CSS**
 
-<a href="YOUR_TIME_TRACKER_REPO_URL">
+<a href="https://green-hour-time-tracking.vercel.app/">
   <img src="https://img.shields.io/badge/View-FF1CF7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="View Personal Time Tracking App" />
 </a>
 
@@ -104,9 +104,9 @@ Track focus sessions and daily work hours.
 
 Location-based forecast and weather dashboard.
 
-**React · Tailwind · Open-Meteo**
+**React · React Router · Tailwind CSS · Open-Meteo**
 
-<a href="YOUR_CLOUDIA_WEATHER_REPO_URL">
+<a href="https://cloudia-app-eight.vercel.app/">
   <img src="https://img.shields.io/badge/View-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=black" alt="View Cloudia Weather App" />
 </a>
 
