@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://github.com/abdurrab70.png" width="110" alt="Md. Abdur Rab" />
+<img src="./assets/A2.png" width="110" alt="Md. Abdur Rab" />
 
 # Md. Abdur Rab
 
