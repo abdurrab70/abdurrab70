@@ -53,7 +53,7 @@ I'm a React & JavaScript Developer passionate about building modern, responsive,
 
 ---
 
-## Featured Projects
+## My Projects
 
 <div align="center">
 
