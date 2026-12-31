@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="./assets/A2.png" width="200" alt="Md. Abdur Rab" />
+<img src="./assets/A.png" width="200" alt="Md. Abdur Rab" />
 
 # Md. Abdur Rab
 
